@@ -2,7 +2,7 @@
  "nguon": "mockups/blender/2.3b-cac-toa.blend · G23b_SaBanTong (Cuong duyệt 11/12)",
  "xuat_ngay": "2026-12-17",
  "don_vi": "1 = 1 đơn vị bản đồ game; trục y lên; game x = Blender X, game z = -(Blender Y + 900)",
- "bytes": 5397828,
+ "bytes": 5770132,
  "toa": {
   "staffgate": {
    "khuon": "CheckIn",
@@ -72,7 +72,8 @@
    "duoi": "Finance_Duoi.glb",
    "tren": "Finance_Tren.glb",
    "xe": null,
-   "xeTrong": null
+   "xeTrong": null,
+   "noiThat": "Finance_NoiThat.glb"
   },
   "hr": {
    "khuon": "HR",
@@ -107,7 +108,8 @@
    "duoi": "HR_Duoi.glb",
    "tren": "HR_Tren.glb",
    "xe": null,
-   "xeTrong": null
+   "xeTrong": null,
+   "noiThat": "HR_NoiThat.glb"
   },
   "c": {
    "khuon": "KhoKhac",
@@ -317,7 +319,8 @@
    "duoi": "LibraryEU_Duoi.glb",
    "tren": "LibraryEU_Tren.glb",
    "xe": null,
-   "xeTrong": null
+   "xeTrong": null,
+   "noiThat": "LibraryEU_NoiThat.glb"
   },
   "lucadWarehouse": {
    "khuon": "LucadKho",
@@ -492,7 +495,8 @@
    "duoi": "ShopB_Duoi.glb",
    "tren": "ShopB_Tren.glb",
    "xe": null,
-   "xeTrong": null
+   "xeTrong": null,
+   "noiThat": "ShopB_NoiThat.glb"
   },
   "studio": {
    "khuon": "StudioEU",
@@ -527,7 +531,8 @@
    "duoi": "StudioEU_Duoi.glb",
    "tren": "StudioEU_Tren.glb",
    "xe": null,
-   "xeTrong": null
+   "xeTrong": null,
+   "noiThat": "StudioEU_NoiThat.glb"
   },
   "tax": {
    "khuon": "Tax",
@@ -562,7 +567,8 @@
    "duoi": "Tax_Duoi.glb",
    "tren": "Tax_Tren.glb",
    "xe": null,
-   "xeTrong": null
+   "xeTrong": null,
+   "noiThat": "Tax_NoiThat.glb"
   },
   "website": {
    "khuon": "WebsiteEU",
@@ -597,7 +603,8 @@
    "duoi": "WebsiteEU_Duoi.glb",
    "tren": "WebsiteEU_Tren.glb",
    "xe": null,
-   "xeTrong": null
+   "xeTrong": null,
+   "noiThat": "WebsiteEU_NoiThat.glb"
   }
  },
  "lop": {
