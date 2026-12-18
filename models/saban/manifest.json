@@ -1,0 +1,611 @@
+{
+ "nguon": "mockups/blender/2.3b-cac-toa.blend · G23b_SaBanTong (Cuong duyệt 11/12)",
+ "xuat_ngay": "2026-12-17",
+ "don_vi": "1 = 1 đơn vị bản đồ game; trục y lên; game x = Blender X, game z = -(Blender Y + 900)",
+ "bytes": 5397828,
+ "toa": {
+  "staffgate": {
+   "khuon": "CheckIn",
+   "inst": "CheckIn",
+   "neo": [
+    -231,
+    0,
+    -24.5
+   ],
+   "than": {
+    "x0": -234.6,
+    "x1": -227.4,
+    "z0": -29.7,
+    "z1": -18.7,
+    "cao": 9.6
+   },
+   "be": {
+    "x0": -239,
+    "x1": -223,
+    "z0": -32,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -239,
+    "x1": -223,
+    "z0": -32,
+    "z1": -12,
+    "cao": 14.88
+   },
+   "cat": 4.2,
+   "duoi": "CheckIn_Duoi.glb",
+   "tren": "CheckIn_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  },
+  "finance": {
+   "khuon": "Finance",
+   "inst": "Finance",
+   "neo": [
+    -124,
+    0,
+    -39.5
+   ],
+   "than": {
+    "x0": -140,
+    "x1": -108,
+    "z0": -50.7,
+    "z1": -24.3,
+    "cao": 15.8
+   },
+   "be": {
+    "x0": -149,
+    "x1": -99,
+    "z0": -56,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -149,
+    "x1": -99,
+    "z0": -56,
+    "z1": -12,
+    "cao": 21
+   },
+   "cat": 8.6,
+   "duoi": "Finance_Duoi.glb",
+   "tren": "Finance_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  },
+  "hr": {
+   "khuon": "HR",
+   "inst": "HR",
+   "neo": [
+    -62,
+    0,
+    18
+   ],
+   "than": {
+    "x0": -78,
+    "x1": -46,
+    "z0": 5.8,
+    "z1": 31,
+    "cao": 15.8
+   },
+   "be": {
+    "x0": -87,
+    "x1": -37,
+    "z0": 0,
+    "z1": 44,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -87,
+    "x1": -37,
+    "z0": 0,
+    "z1": 44,
+    "cao": 21
+   },
+   "cat": 8.6,
+   "duoi": "HR_Duoi.glb",
+   "tren": "HR_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  },
+  "c": {
+   "khuon": "KhoKhac",
+   "inst": "KhoKhac",
+   "neo": [
+    45,
+    0,
+    -35
+   ],
+   "than": {
+    "x0": 13.71,
+    "x1": 76.79,
+    "z0": -46.29,
+    "z1": -23.96,
+    "cao": 9
+   },
+   "be": {
+    "x0": 7,
+    "x1": 83,
+    "z0": -50,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": 7,
+    "x1": 83,
+    "z0": -50,
+    "z1": -12,
+    "cao": 10.76
+   },
+   "cat": null,
+   "duoi": "KhoKhac_Duoi.glb",
+   "tren": "KhoKhac_Tren.glb",
+   "xe": "KhoKhac_Xe.glb",
+   "xeTrong": "KhoKhac_XeTrong.glb"
+  },
+  "b": {
+   "khuon": "KhoLT",
+   "inst": "KhoLT",
+   "neo": [
+    -47,
+    0,
+    -38.5
+   ],
+   "than": {
+    "x0": -80.29,
+    "x1": -9.36,
+    "z0": -51.79,
+    "z1": -25.46,
+    "cao": 9.5
+   },
+   "be": {
+    "x0": -87,
+    "x1": -7,
+    "z0": -56,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -87,
+    "x1": -7,
+    "z0": -56,
+    "z1": -12,
+    "cao": 11.36
+   },
+   "cat": null,
+   "duoi": "KhoLT_Duoi.glb",
+   "tren": "KhoLT_Tren.glb",
+   "xe": "KhoLT_Xe.glb",
+   "xeTrong": "KhoLT_XeTrong.glb"
+  },
+  "f": {
+   "khuon": "KhoNho",
+   "inst": "KhoNho_A19",
+   "neo": [
+    254,
+    0,
+    -32
+   ],
+   "than": {
+    "x0": 230.71,
+    "x1": 277.29,
+    "z0": -41.29,
+    "z1": -22.96,
+    "cao": 7.8
+   },
+   "be": {
+    "x0": 225,
+    "x1": 283,
+    "z0": -44,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": 225,
+    "x1": 283,
+    "z0": -44,
+    "z1": -12,
+    "cao": 9.02
+   },
+   "cat": null,
+   "duoi": "KhoNho_Duoi.glb",
+   "tren": "KhoNho_Tren.glb",
+   "xe": "KhoNho_Xe.glb",
+   "xeTrong": "KhoNho_XeTrong.glb"
+  },
+  "d": {
+   "khuon": "KhoNho",
+   "inst": "KhoNho_DUY",
+   "neo": [
+    122,
+    0,
+    -32
+   ],
+   "than": {
+    "x0": 98.71,
+    "x1": 145.29,
+    "z0": -41.29,
+    "z1": -22.96,
+    "cao": 7.8
+   },
+   "be": {
+    "x0": 93,
+    "x1": 151,
+    "z0": -44,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": 93,
+    "x1": 151,
+    "z0": -44,
+    "z1": -12,
+    "cao": 9.02
+   },
+   "cat": null,
+   "duoi": "KhoNho_Duoi.glb",
+   "tren": "KhoNho_Tren.glb",
+   "xe": "KhoNho_Xe.glb",
+   "xeTrong": "KhoNho_XeTrong.glb"
+  },
+  "e": {
+   "khuon": "KhoNho",
+   "inst": "KhoNho_NoBu",
+   "neo": [
+    188,
+    0,
+    -32
+   ],
+   "than": {
+    "x0": 164.71,
+    "x1": 211.29,
+    "z0": -41.29,
+    "z1": -22.96,
+    "cao": 7.8
+   },
+   "be": {
+    "x0": 159,
+    "x1": 217,
+    "z0": -44,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": 159,
+    "x1": 217,
+    "z0": -44,
+    "z1": -12,
+    "cao": 9.02
+   },
+   "cat": null,
+   "duoi": "KhoNho_Duoi.glb",
+   "tren": "KhoNho_Tren.glb",
+   "xe": "KhoNho_Xe.glb",
+   "xeTrong": "KhoNho_XeTrong.glb"
+  },
+  "library": {
+   "khuon": "LibraryEU",
+   "inst": "LibraryEU",
+   "neo": [
+    -186,
+    0,
+    -40.2
+   ],
+   "than": {
+    "x0": -202,
+    "x1": -170,
+    "z0": -50.8,
+    "z1": -26.2,
+    "cao": 15.8
+   },
+   "be": {
+    "x0": -213,
+    "x1": -159,
+    "z0": -58,
+    "z1": -12,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -213,
+    "x1": -159,
+    "z0": -58,
+    "z1": -12,
+    "cao": 25.55
+   },
+   "cat": 8.6,
+   "duoi": "LibraryEU_Duoi.glb",
+   "tren": "LibraryEU_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  },
+  "lucadWarehouse": {
+   "khuon": "LucadKho",
+   "inst": "LucadKho",
+   "neo": [
+    -133,
+    0,
+    -139
+   ],
+   "than": {
+    "x0": -162.35,
+    "x1": -104.65,
+    "z0": -155.55,
+    "z1": -133.09,
+    "cao": 9.5
+   },
+   "be": {
+    "x0": -165,
+    "x1": -101,
+    "z0": -156,
+    "z1": -122,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -165,
+    "x1": -101,
+    "z0": -156,
+    "z1": -122,
+    "cao": 10.5
+   },
+   "cat": null,
+   "duoi": "LucadKho_Duoi.glb",
+   "tren": "LucadKho_Tren.glb",
+   "xe": "LucadKho_Xe.glb",
+   "xeTrong": null
+  },
+  "lucadDistribution": {
+   "khuon": "LucadPP",
+   "inst": "LucadPP",
+   "neo": [
+    -133,
+    0,
+    -90
+   ],
+   "than": {
+    "x0": -161.13,
+    "x1": -100.45,
+    "z0": -109.55,
+    "z1": -81.59,
+    "cao": 15
+   },
+   "be": {
+    "x0": -167,
+    "x1": -99,
+    "z0": -110,
+    "z1": -70,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -167,
+    "x1": -99,
+    "z0": -110,
+    "z1": -70,
+    "cao": 17.96
+   },
+   "cat": null,
+   "duoi": "LucadPP_Duoi.glb",
+   "tren": "LucadPP_Tren.glb",
+   "xe": "LucadPP_Xe.glb",
+   "xeTrong": null
+  },
+  "a": {
+   "khuon": "MainWH",
+   "inst": "MainWarehouse",
+   "neo": [
+    61,
+    0,
+    29.5
+   ],
+   "than": {
+    "x0": 18.97,
+    "x1": 111.18,
+    "z0": 5.82,
+    "z1": 40.03,
+    "cao": 11.1
+   },
+   "be": {
+    "x0": 7,
+    "x1": 115,
+    "z0": 0,
+    "z1": 59,
+    "cao": 0
+   },
+   "ca_toa": {
+    "x0": 7,
+    "x1": 115,
+    "z0": 0,
+    "z1": 59,
+    "cao": 17.96
+   },
+   "cat": null,
+   "duoi": "MainWH_Duoi.glb",
+   "tren": "MainWH_Tren.glb",
+   "xe": "MainWH_Xe.glb",
+   "xeTrong": "MainWH_XeTrong.glb"
+  },
+  "shipping": {
+   "khuon": "ShippingEU",
+   "inst": "ShippingEU",
+   "neo": [
+    86,
+    0,
+    98
+   ],
+   "than": {
+    "x0": 61.44,
+    "x1": 110.56,
+    "z0": 75.44,
+    "z1": 110.88,
+    "cao": 21.65
+   },
+   "be": {
+    "x0": 50,
+    "x1": 122,
+    "z0": 71,
+    "z1": 131,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": 50,
+    "x1": 122,
+    "z0": 71,
+    "z1": 131,
+    "cao": 25.78
+   },
+   "cat": 8.6,
+   "duoi": "ShippingEU_Duoi.glb",
+   "tren": "ShippingEU_Tren.glb",
+   "xe": null,
+   "xeTrong": "ShippingEU_XeTrong.glb"
+  },
+  "online": {
+   "khuon": "ShopB",
+   "inst": "ShopB",
+   "neo": [
+    0,
+    0,
+    94
+   ],
+   "than": {
+    "x0": -20.78,
+    "x1": 20.78,
+    "z0": 76.22,
+    "z1": 111.5,
+    "cao": 22.34
+   },
+   "be": {
+    "x0": -38,
+    "x1": 38,
+    "z0": 71,
+    "z1": 133,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -38,
+    "x1": 38,
+    "z0": 71,
+    "z1": 133,
+    "cao": 27.35
+   },
+   "cat": 8.6,
+   "duoi": "ShopB_Duoi.glb",
+   "tren": "ShopB_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  },
+  "studio": {
+   "khuon": "StudioEU",
+   "inst": "StudioEU",
+   "neo": [
+    -188,
+    0,
+    18.8
+   ],
+   "than": {
+    "x0": -206,
+    "x1": -170,
+    "z0": 8.2,
+    "z1": 33,
+    "cao": 15.8
+   },
+   "be": {
+    "x0": -217,
+    "x1": -159,
+    "z0": 0,
+    "z1": 48,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -217,
+    "x1": -159,
+    "z0": 0,
+    "z1": 48,
+    "cao": 24.72
+   },
+   "cat": 8.6,
+   "duoi": "StudioEU_Duoi.glb",
+   "tren": "StudioEU_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  },
+  "tax": {
+   "khuon": "Tax",
+   "inst": "Tax",
+   "neo": [
+    -124,
+    0,
+    17
+   ],
+   "than": {
+    "x0": -139.5,
+    "x1": -108.5,
+    "z0": 5.8,
+    "z1": 31,
+    "cao": 15.8
+   },
+   "be": {
+    "x0": -149,
+    "x1": -99,
+    "z0": 0,
+    "z1": 44,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -149,
+    "x1": -99,
+    "z0": 0,
+    "z1": 44,
+    "cao": 25.45
+   },
+   "cat": 8.6,
+   "duoi": "Tax_Duoi.glb",
+   "tren": "Tax_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  },
+  "website": {
+   "khuon": "WebsiteEU",
+   "inst": "WebsiteEU",
+   "neo": [
+    -78,
+    0,
+    90.2
+   ],
+   "than": {
+    "x0": -95.4,
+    "x1": -60.6,
+    "z0": 78.4,
+    "z1": 108.4,
+    "cao": 14.4
+   },
+   "be": {
+    "x0": -106,
+    "x1": -50,
+    "z0": 71,
+    "z1": 121,
+    "cao": 0.06
+   },
+   "ca_toa": {
+    "x0": -106,
+    "x1": -50,
+    "z0": 71,
+    "z1": 121,
+    "cao": 17.82
+   },
+   "cat": 8.6,
+   "duoi": "WebsiteEU_Duoi.glb",
+   "tren": "WebsiteEU_Tren.glb",
+   "xe": null,
+   "xeTrong": null
+  }
+ },
+ "lop": {
+  "SBT_Nen": "SBT_Nen.glb",
+  "SBT_Duong": "SBT_Duong.glb",
+  "SBT_CanhQuan": "SBT_CanhQuan.glb",
+  "SBT_TrangTri": "SBT_TrangTri.glb",
+  "SBT_PhoAn": "SBT_PhoAn.glb",
+  "SBT_PhongHop": "SBT_PhongHop.glb"
+ }
+}

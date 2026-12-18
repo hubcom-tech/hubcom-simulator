@@ -1,0 +1,194 @@
+{
+  "models": {
+    "small_crate": {
+      "boot": true
+    },
+    "road_street_straight": {
+      "boot": true
+    },
+    "road_street_plain": {
+      "boot": true
+    },
+    "road_street_corner": {
+      "boot": true
+    },
+    "road_street_t": {
+      "boot": true
+    },
+    "road_street_cross": {
+      "boot": true
+    },
+    "road_street_drive": {
+      "boot": true
+    },
+    "road_footpath": {
+      "boot": true
+    },
+    "person_parts": {
+      "boot": true
+    },
+    "kit_nature": {
+      "boot": true,
+      "kit": true
+    },
+    "kit_wear": {
+      "late": true,
+      "kit": true
+    },
+    "building_retail": {
+      "boot": true
+    },
+    "building_online": {
+      "boot": true
+    },
+    "building_warehouse": {
+      "boot": true,
+      "preview": {
+        "accent": "#3978a5",
+        "roof": "#3a74b0"
+      }
+    },
+    "building_office": {
+      "late": true,
+      "preview": {
+        "accent": "#1f7a5a"
+      }
+    },
+    "building_studio": {
+      "late": true,
+      "preview": {
+        "accent": "#b0567c"
+      }
+    },
+    "building_library": {
+      "late": true
+    },
+    "building_shipping": {
+      "late": true
+    },
+    "building_website": {
+      "late": true
+    },
+    "medium_gate_pillar": {
+      "late": true,
+      "preview": {
+        "accent": "#2f4f45",
+        "cap": "#e9e4d8"
+      }
+    },
+    "medium_gate_booth": {
+      "late": true,
+      "preview": {
+        "accent": "#2f4f45"
+      }
+    },
+    "building_roof_finance": {
+      "late": true,
+      "preview": {
+        "roof": "#0e7c86"
+      }
+    },
+    "building_roof_tax": {
+      "late": true,
+      "preview": {
+        "roof": "#3f5a7a"
+      }
+    },
+    "building_roof_studio": {
+      "late": true,
+      "preview": {
+        "roof": "#7e57c2"
+      }
+    },
+    "building_roof_online": {
+      "late": true,
+      "preview": {
+        "roof": "#2563eb"
+      }
+    },
+    "building_roof_retail": {
+      "late": true,
+      "preview": {
+        "roof": "#c2185b"
+      }
+    },
+    "building_roof_library": {
+      "late": true,
+      "preview": {
+        "roof": "#2e4a6b"
+      }
+    },
+    "building_roof_shipping": {
+      "late": true,
+      "preview": {
+        "roof": "#3978a5"
+      }
+    },
+    "building_roof_hr": {
+      "late": true,
+      "preview": {
+        "roof": "#7a5ba8"
+      }
+    },
+    "creative_q_worker_m": {
+      "late": true
+    },
+    "creative_q_worker_f": {
+      "late": true
+    },
+    "creative_q_suit_m": {
+      "late": true
+    },
+    "creative_q_suit_f": {
+      "late": true
+    },
+    "creative_q_casual2_m": {
+      "late": true
+    },
+    "creative_q_casual2_f": {
+      "late": true
+    },
+    "creative_q_doctor_m": {
+      "late": true
+    },
+    "creative_q_doctor_f": {
+      "late": true
+    },
+    "creative_q_casual_m": {
+      "late": true
+    },
+    "creative_q_casual_f": {
+      "late": true
+    },
+    "creative_q_casual3_m": {
+      "late": true
+    },
+    "creative_q_casual3_f": {
+      "late": true
+    },
+    "creative_q_old_m": {
+      "late": true
+    },
+    "creative_q_old_f": {
+      "late": true
+    },
+    "creative_q_chef_m": {
+      "late": true
+    },
+    "creative_q_chef_f": {
+      "late": true
+    },
+    "medium_mannequin": {
+      "late": true,
+      "preview": {
+        "dress": "#d9988d"
+      }
+    },
+    "medium_perfume_stand": {
+      "late": true
+    },
+    "medium_bag_stack": {
+      "late": true
+    }
+  }
+}
